@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Live Mango Detection</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Live Mango Detection</h1>
+      <img src="{{ url_for('video_feed') }}" id="video-feed" alt="Live Feed" />
+      <div class="button-row">
+        <button onclick="captureImage()">Capture Image</button>
+        <a href="{{ url_for('home') }}" class="button">Back to Home</a>
+      </div>
+    </div>
+    <script src="{{ url_for('static', filename='js/live.js') }}"></script>
+  </body>
+</html>
